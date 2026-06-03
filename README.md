@@ -2,9 +2,9 @@
 
 ![header](https://capsule-render.vercel.app/api?type=waving&color=0:6A5CFF,50:B26CFF,100:6AE7FF&height=210&section=header&text=Feng%20Zitong&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Overseas%20Marketing%20%7C%20AI%20Workflow%20%7C%20Content%20Operations&descAlignY=58&descSize=16)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-View%20My%20Work-B26CFF?style=for-the-badge)](这里替换成你的作品集公开链接)
+[![Portfolio](https://img.shields.io/badge/Portfolio-View%20My%20Work-B26CFF?style=for-the-badge)](https://zitongfeng009-ux.github.io/fengzitong-portfolio/)
 [![Email](https://img.shields.io/badge/Email-2069918340%40qq.com-6AE7FF?style=for-the-badge)](mailto:2069918340@qq.com)
-[![GitHub](https://img.shields.io/badge/GitHub-fengzitong01-ffffff?style=for-the-badge&logo=github&logoColor=000000)](https://github.com/fengzitong01)
+[![GitHub](https://img.shields.io/badge/GitHub-zitongfeng009--ux-ffffff?style=for-the-badge&logo=github&logoColor=000000)](https://github.com/zitongfeng009-ux)
 
 </div>
 
@@ -34,7 +34,7 @@ An OpenClaw skill that analyzes daily work records, generates structured busines
 - Output: Feishu document + local JSON backup
 - Value: supports daily review, follow-up, knowledge management, and workflow optimization
 
-Repository: [daily-summary-skill](https://github.com/fengzitong01/daily-summary-skill)
+Repository: [daily-summary-skill](https://github.com/zitongfeng009-ux/daily-summary-skill)
 
 ### Marketing Job Prep Assistant
 
@@ -48,7 +48,7 @@ An AI-assisted workflow for marketing job preparation, JD analysis, interview ma
 - STAR interview preparation
 - Application progress tracking
 
-Repository: [fengzitong-job-prep-assistant](https://github.com/fengzitong01/fengzitong-job-prep-assistant)
+Repository: [fengzitong-job-prep-assistant](https://github.com/zitongfeng009-ux/fengzitong-job-prep-assistant)
 
 ## Background
 
@@ -73,14 +73,13 @@ The goal is not to show that I write the most code. The goal is to show that I c
 
 ## Activity
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=fengzitong01&show_icons=true&theme=tokyonight&hide_border=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=zitongfeng009-ux&show_icons=true&theme=tokyonight&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=fengzitong01&layout=compact&theme=tokyonight&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=zitongfeng009-ux&layout=compact&theme=tokyonight&hide_border=true)
 
 ## Contact
 
 - Email: 2069918340@qq.com
-- Portfolio: 这里替换成你的作品集公开链接
+- Portfolio: https://zitongfeng009-ux.github.io/fengzitong-portfolio/
 
 ![footer](https://capsule-render.vercel.app/api?type=waving&color=0:6AE7FF,50:B26CFF,100:6A5CFF&height=120&section=footer)
-
